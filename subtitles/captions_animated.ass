@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Devanagari,72,&H00FFFFFF,&H0000FFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,90,90,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.28,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k36}सोचिए, {\k14}आप {\k28}पनीर {\k36}काटें {\k14}और
+Dialogue: 0,0:00:01.28,0:00:03.41,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k28}उसके {\k28}अंदर {\k50}सैकड़ों\N{\k64}छोटे-छोटे {\k43}लार्वा
+Dialogue: 0,0:00:03.41,0:00:04.12,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k28}रेंग {\k21}रहे {\k22}हों!
+Dialogue: 0,0:00:04.12,0:00:05.23,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k30}क्या {\k15}आप {\k22}उसे {\k30}खाने {\k14}की
+Dialogue: 0,0:00:05.23,0:00:06.12,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k45}हिम्मत {\k44}करेंगे?
+Dialogue: 0,0:00:06.70,0:00:08.56,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k32}इटली {\k16}के {\k81}सार्डिनिया {\k40}द्वीप {\k17}पर
+Dialogue: 0,0:00:08.56,0:00:10.34,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k16}एक {\k24}ऐसा {\k65}पारंपरिक {\k32}पनीर {\k41}बनाया
+Dialogue: 0,0:00:10.34,0:00:11.63,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k32}जाता {\k16}है, {\k40}जिसका {\k24}नाम {\k17}है
+Dialogue: 0,0:00:11.63,0:00:12.44,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k32}कैसू {\k49}मारज़ू।
+Dialogue: 0,0:00:12.44,0:00:13.38,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k15}यह {\k29}भेड़ {\k15}के {\k22}दूध {\k13}से
+Dialogue: 0,0:00:13.38,0:00:14.40,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k29}बनने {\k29}वाला {\k29}पनीर {\k15}है।
+Dialogue: 0,0:00:14.72,0:00:16.20,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k34}लेकिन {\k27}इसकी {\k27}सबसे {\k34}हैरान {\k26}करने
+Dialogue: 0,0:00:16.20,0:00:17.48,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k27}वाली {\k20}बात {\k13}है {\k34}इसमें {\k34}मौजूद
+Dialogue: 0,0:00:17.48,0:00:18.22,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k34}जिंदा {\k40}लार्वा!
+Dialogue: 0,0:00:18.22,0:00:19.76,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k41}दरअसल, {\k32}चीज़ {\k41}फ्लाई {\k24}नाम {\k16}की
+Dialogue: 0,0:00:19.76,0:00:21.30,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k41}मक्खी {\k16}के {\k49}लार्वा {\k16}इस {\k32}पनीर
+Dialogue: 0,0:00:21.30,0:00:22.44,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k24}में {\k32}पाले {\k32}जाते {\k26}हैं।
+Dialogue: 0,0:00:22.44,0:00:23.66,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k14}ये {\k29}पनीर {\k14}के {\k29}अंदर {\k35}मौजूद
+Dialogue: 0,0:00:23.66,0:00:25.01,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k21}वसा {\k14}को {\k43}तोड़ते {\k21}हैं, {\k37}जिससे
+Dialogue: 0,0:00:25.01,0:00:26.30,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k29}इसकी {\k36}बनावट {\k29}बेहद {\k21}नरम {\k14}और
+Dialogue: 0,0:00:26.30,0:00:27.30,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k43}क्रीमी {\k14}हो {\k29}जाती {\k14}है।
+Dialogue: 0,0:00:27.80,0:00:29.18,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k21}कुछ {\k48}स्थानीय {\k21}लोग {\k21}इसे {\k27}अपनी
+Dialogue: 0,0:00:29.18,0:00:31.19,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k55}पारंपरिक {\k35}खाद्य\N{\k55}संस्कृति {\k14}का {\k42}हिस्सा
+Dialogue: 0,0:00:31.19,0:00:31.74,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k35}मानते {\k20}हैं।
+Dialogue: 0,0:00:31.74,0:00:33.47,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k36}लेकिन {\k29}इसका {\k29}सेवन {\k65}स्वास्थ्य {\k14}के
+Dialogue: 0,0:00:33.47,0:00:34.70,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k22}लिए {\k36}जोखिम {\k22}भरा {\k14}हो {\k29}सकता
+Dialogue: 0,0:00:34.70,0:00:34.84,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k14}है।
+Dialogue: 0,0:00:34.84,0:00:36.73,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k83}वैज्ञानिकों {\k15}ने {\k30}इसके {\k23}साथ {\k38}जुड़े
+Dialogue: 0,0:00:36.73,0:00:38.54,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k53}संक्रमण {\k15}और {\k30}पाचन {\k45}संबंधी {\k38}खतरों
+Dialogue: 0,0:00:38.54,0:00:39.52,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k15}पर {\k38}चिंता {\k30}जताई {\k15}है।
+Dialogue: 0,0:00:39.52,0:00:41.08,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k30}यानी {\k15}एक {\k22}तरफ {\k45}सदियों {\k44}पुरानी
+Dialogue: 0,0:00:41.08,0:00:42.64,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k45}परंपरा, {\k15}तो {\k37}दूसरी {\k22}तरफ {\k37}खाद्य
+Dialogue: 0,0:00:42.64,0:00:43.60,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k52}सुरक्षा {\k15}का {\k29}सवाल!
+Dialogue: 0,0:00:43.60,0:00:45.27,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k39}क्या {\k20}आप {\k30}इसे {\k59}खाएंगे {\k19}या
+Dialogue: 0,0:00:45.27,0:00:46.94,Default,,0,0,0,,{\fscx85\fscy85\t(0,90,\fscx110\fscy110)\t(90,160,\fscx100\fscy100)} {\k49}देखकर {\k20}ही {\k29}दूर {\k69}भागेंगे?

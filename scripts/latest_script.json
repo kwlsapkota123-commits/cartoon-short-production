@@ -1,0 +1,56 @@
+{
+  "title": "सार्डिनिया का जंगली पनीर: केसू मारज़ू",
+  "hook": "क्या आप कभी ऐसे पनीर के बारे में सुना है, जो जिंदा मक्खियों के लार्वा से बनता हो? चलिए जानते हैं उसकी कहानी!",
+  "narration": "सार्डिनिया के छोटे से द्वीप पर एक अनोखा पनीर है, जिसे ‘केसू मारज़ू’ कहा जाता है। यह पनीर आम तौर पर भेड़ के दूध से बनाया जाता है, पर इसका खास हिस्सा यह है कि इसमें जिंदा लार्वा, यानी की कामेरे-रोपण वाले मक्खियाँ, रहती हैं।\n\nपहले पनीर को परिपक्व करने के लिए भेड़ के दूध को पकी हुई तरह से पकी हुई पनीर बनाते हैं, जिसे ‘पेकोरिनो’ कहते हैं। फिर, पनीर की सतह पर थोड़ी सी छेद कर दी जाती है और उसे हल्का सा तेल लगाया जाता है, ताकि ‘पियोफिला केसि’ नामक पनीर मक्खी अपने अंडे वहाँ जमा सके।\n\nअंडे फूटते ही लार्वा पनीर के अंदर घुसकर उसके वसा और प्रोटीन को तोड़ते हैं। इस प्रक्रिया से पनीर की बनावट नरम हो जाती है और एक गाढ़ा, क्रीमी ‘लैग्रिमा’ नाम का तरल निकलने लगता है। यही कारण है कि केसू मारज़ू को ‘सड़ता हुआ पनीर’ कहा जाता है।\n\nहालाँकि, यह पनीर स्वाद में बहुत अनोखा और तीखा होता है, पर इसका सेवन बहुत जोखिम भरा हो सकता है। लार्वा पेट के अम्ल को सहन कर सकते हैं और पेट में पहुँच कर ‘प्स्यूडोमायासिस’ नामक स्थिति पैदा कर सकते हैं, जिससे उल्टी और पेट में दर्द हो सकता है। इसलिए, इटली के 1962 के खाद्य स्वच्छता कानून के तहत इसे बेचने पर रोक है, और यूरोपीय संघ में भी यह अनसुरक्षित माना जाता है।\n\nफिर भी, स्थानीय लोग इसे पारंपरिक त्योहारों में खासकर ‘कैंनौआ’ नामक लाल द्राक्षरस के साथ परोसते हैं। वे कहते हैं कि यह पनीर उनकी सांस्कृतिक पहचान का हिस्सा है, और इसे सुरक्षित रखने के लिए केवल सीमित जगहों पर ही बनाया जाता है।\n\nइस तरह, केसू मारज़ू एक धूमधाम वाली कहानी है, जिसमें परंपरा, विज्ञान और कानून सब एक साथ मिलते हैं। क्या आपको लगता है कि इस तरह के अनोखे पनीर को आज भी बनाना चाहिए?",
+  "ending_question": "क्या आप कभी केसू मारज़ू आज़माना चाहेंगे, और क्यों?",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration_segment": "सार्डिनिया के छोटे द्वीप पर एक अनोखा पनीर है, जिसे ‘केसू मारज़ू’ कहा जाता है।",
+      "image_prompt": "A bright 2D cartoon illustration of a small, lush island named Sardinia with a picturesque coastline and a traditional cheese factory in the foreground. The scene shows a friendly, middle-aged farmer in a simple white shirt and cap, holding a wheel of cheese. The sky is clear and the sun is shining. The style is colorful and expressive with clean outlines.",
+      "camera_motion": "Pan from left to right over the island scenery"
+    },
+    {
+      "scene_number": 2,
+      "narration_segment": "यह पनीर आम तौर पर भेड़ के दूध से बनाया जाता है, पर इसका खास हिस्सा यह है कि इसमें जिंदा लार्वा, यानी की कामेरे-रोपण वाले मक्खियाँ, रहती हैं।",
+      "image_prompt": "Inside a cozy cheese workshop, a close‑up of a wheel of sheep cheese being sliced to show a creamy interior. A small cartoonish fly (Piophila casei) with tiny wings is perched on the surface, ready to lay eggs. The worker is a young woman with a blue apron, smiling. The setting is warm, with wooden shelves and cheese blocks around. The style is detailed yet playful.",
+      "camera_motion": "Zoom in on the cheese wheel and fly"
+    },
+    {
+      "scene_number": 3,
+      "narration_segment": "पहले पनीर को परिपक्व करने के लिए भेड़ के दूध को पकी हुई तरह से पकी हुई पनीर बनाते हैं, जिसे ‘पेकोरिनो’ कहते हैं।",
+      "image_prompt": "A 2D cartoon showing a traditional cheese vat with bubbling whey, a pot of golden milk being poured, and a hand shaping the curds into a wheel. An elderly cheese maker in a white smock is carefully pressing the cheese. The background shows a rustic kitchen with pots and wooden boards. The scene is vibrant and lively.",
+      "camera_motion": "Slow dolly in from the background to the cheese maker"
+    },
+    {
+      "scene_number": 4,
+      "narration_segment": "फिर, पनीर की सतह पर थोड़ी सी छेद कर दी जाती है और उसे हल्का सा तेल लगाया जाता है, ताकि ‘पियोफिला केसि’ नामक पनीर मक्खी अपने अंडे वहाँ जमा सके।",
+      "image_prompt": "A close‑up of a cheese wheel with a small hole in the rind, a finger gently applying a thin sheen of olive oil over the surface. A pair of cartoonish insect wings flutter nearby. The setting is a wooden table with cheese tools. The style is clean, with bright colors and clear lines.",
+      "camera_motion": "Tilt down to focus on the oil application"
+    },
+    {
+      "scene_number": 5,
+      "narration_segment": "अंडे फूटते ही लार्वा पनीर के अंदर घुसकर उसके वसा और प्रोटीन को तोड़ते हैं।",
+      "image_prompt": "An animated cross‑section of a cheese wheel showing tiny larvae crawling inside, breaking down fat droplets into smaller particles. The background shows a subtle gradient to indicate the interior. The larvae are friendly cartoon creatures with big eyes. The overall tone is educational yet whimsical.",
+      "camera_motion": "Rotating circle around the cheese cross‑section"
+    },
+    {
+      "scene_number": 6,
+      "narration_segment": "इस प्रक्रिया से पनीर की बनावट नरम हो जाती है और एक गाढ़ा, क्रीमी ‘लैग्रिमा’ नाम का तरल निकलने लगता है।",
+      "image_prompt": "A 2D cartoon of a cheese wheel with a glossy, milky liquid pooling around the edges. A small droplet named ‘लैग्रिमा’ (teardrop) is shown with a tiny face, smiling. The cheese wheel is on a wooden platter, and a spoon is placed beside it. The setting is elegant, with soft lighting.",
+      "camera_motion": "Zoom out to reveal the entire cheese wheel"
+    },
+    {
+      "scene_number": 7,
+      "narration_segment": "हालाँकि, यह पनीर स्वाद में बहुत अनोखा और तीखा होता है, पर इसका सेवन बहुत जोखिम भरा हो सकता है।",
+      "image_prompt": "A cautious adult character holding a spooned portion of the cheese, looking slightly worried. Around them, icons of warning signs, a stomach icon with a lightning bolt, and a question mark appear. The background is a simple kitchen. The style is gentle yet informative.",
+      "camera_motion": "Pan left to right across the kitchen scene"
+    },
+    {
+      "scene_number": 8,
+      "narration_segment": "क्या आपको लगता है कि इस तरह के अनोखे पनीर को आज भी बनाना चाहिए, और क्यों?",
+      "image_prompt": "A lively 2D cartoon of the farmer from scene 1, now standing beside a table with a plate of cheese and a glass of wine. The farmer looks thoughtful, raising a hand as if asking a question. The background shows a sunset over the island. The style is warm and engaging.",
+      "camera_motion": "Slow zoom in to the farmer’s face"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "style": "2D storybook cartoon, clean bold outlines, expressive characters, rich colors, cinematic lighting, consistent visual style, vertical 9:16 composition, no text, no letters, no logos, no watermark",
+  "character_guide": "A curious young Sardinian man, around 25 years old, short wavy dark hair, warm olive skin, simple cream shirt and dark brown vest. Keep his appearance identical whenever he appears.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration_segment": "सोचिए, आप पनीर काटें और उसके अंदर सैकड़ों छोटे-छोटे लार्वा रेंग रहे हों! क्या आप उसे खाने की हिम्मत करेंगे?",
+      "image_prompt": "Close-up of a piece of unusual soft cheese cut open on a rustic wooden table, many tiny pale cheese-fly larvae visibly crawling inside, a shocked young man's hands pulling away, dramatic but non-graphic, curious and surprising atmosphere."
+    },
+    {
+      "scene_number": 2,
+      "narration_segment": "इटली के सार्डिनिया द्वीप पर एक ऐसा पारंपरिक पनीर बनाया जाता है, जिसका नाम है कैसू मारज़ू।",
+      "image_prompt": "Beautiful establishing view of Sardinia, Italy, with a traditional stone village, Mediterranean countryside and rolling hills, the same young Sardinian man standing in the foreground looking curious."
+    },
+    {
+      "scene_number": 3,
+      "narration_segment": "यह भेड़ के दूध से बनने वाला पनीर है। लेकिन इसकी सबसे हैरान करने वाली बात है इसमें मौजूद जिंदा लार्वा!",
+      "image_prompt": "Rustic Sardinian farmhouse kitchen, a round sheep-milk cheese on a wooden board, close view showing its soft interior and tiny pale larvae, the same young man looking surprised in the background."
+    },
+    {
+      "scene_number": 4,
+      "narration_segment": "दरअसल, चीज़ फ्लाई नाम की मक्खी के लार्वा इस पनीर में पाले जाते हैं।",
+      "image_prompt": "Educational natural-history style illustration of a small cheese fly near a round cheese, with a few tiny pale larvae visible on the cheese surface, realistic insect anatomy but friendly 2D cartoon treatment, no labels or diagrams with text."
+    },
+    {
+      "scene_number": 5,
+      "narration_segment": "ये पनीर के अंदर मौजूद वसा को तोड़ते हैं, जिससे इसकी बनावट बेहद नरम और क्रीमी हो जाती है।",
+      "image_prompt": "Detailed cutaway view of soft cheese with tiny larvae inside, showing the cheese becoming smooth, moist and creamy, appetizing food-texture illustration without exaggeration, clean educational 2D cartoon."
+    },
+    {
+      "scene_number": 6,
+      "narration_segment": "कुछ स्थानीय लोग इसे अपनी पारंपरिक खाद्य संस्कृति का हिस्सा मानते हैं।",
+      "image_prompt": "A small traditional Sardinian family gathering around a rustic wooden dining table, an adult local presenting a small cheese on a plate, warm welcoming farmhouse atmosphere, the same young man observing respectfully."
+    },
+    {
+      "scene_number": 7,
+      "narration_segment": "लेकिन इसका सेवन स्वास्थ्य के लिए जोखिम भरा हो सकता है। वैज्ञानिकों ने इसके साथ जुड़े संक्रमण और पाचन संबंधी खतरों पर चिंता जताई है।",
+      "image_prompt": "Serious educational 2D cartoon scene: the same young man looking concerned while a food-safety scientist in a clean laboratory coat examines a cheese sample under a microscope, subtle laboratory background, no frightening medical imagery."
+    },
+    {
+      "scene_number": 8,
+      "narration_segment": "यानी एक तरफ सदियों पुरानी परंपरा, तो दूसरी तरफ खाद्य सुरक्षा का सवाल! अब बताइए, क्या आप इसे खाएंगे या देखकर ही दूर भागेंगे?",
+      "image_prompt": "The same young Sardinian man standing between a traditional rustic cheese platter on one side and a clean food-safety laboratory setting on the other, looking thoughtfully at the viewer, expressive face, memorable cinematic ending."
+    }
+  ]
+}

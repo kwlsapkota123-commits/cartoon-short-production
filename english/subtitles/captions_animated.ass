@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,68,&H00FFFFFF,&H0000FFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,2,90,90,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.08,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf44}Imagine {\kf40}building {\kf22}a\N{\kf27}four-storey {\kf48}house,
+Dialogue: 0,0:00:02.08,0:00:03.76,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf52}and {\kf28}leaving {\kf20}a\N{\kf36}giant {\kf32}tree
+Dialogue: 0,0:00:03.76,0:00:04.92,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf36}growing {\kf32}right {\kf18}through\N{\kf14}the {\kf16}middle
+Dialogue: 0,0:00:04.92,0:00:07.42,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf20}of {\kf14}it. {\kf56}It\N{\kf30}sounds {\kf60}unbelievable.
+Dialogue: 0,0:00:07.66,0:00:10.20,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf84}But {\kf56}one {\kf42}family\N{\kf22}in {\kf50}Jabalpur,
+Dialogue: 0,0:00:10.34,0:00:11.92,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf22}India, {\kf54}actually {\kf26}did\N{\kf30}something {\kf26}like
+Dialogue: 0,0:00:11.92,0:00:14.68,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf28}this. {\kf50}The {\kf27}Kesharwani\N{\kf40}family {\kf24}had
+Dialogue: 0,0:00:14.68,0:00:16.18,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf16}a {\kf28}large {\kf17}peepal\N{\kf34}tree {\kf38}standing
+Dialogue: 0,0:00:16.18,0:00:17.34,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf22}in {\kf14}their {\kf34}garden\N{\kf36}when {\kf10}they
+Dialogue: 0,0:00:17.34,0:00:18.44,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf36}decided {\kf18}to {\kf22}build\N{\kf16}a {\kf18}bigger
+Dialogue: 0,0:00:18.44,0:00:20.78,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf40}home. {\kf38}Most {\kf22}people\N{\kf24}might {\kf10}have
+Dialogue: 0,0:00:20.78,0:00:22.24,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf18}cut {\kf16}the {\kf22}tree\N{\kf28}down. {\kf40}But
+Dialogue: 0,0:00:22.24,0:00:23.52,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf22}this {\kf34}family {\kf34}wanted\N{\kf18}to {\kf20}keep
+Dialogue: 0,0:00:23.52,0:00:26.94,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf12}it {\kf30}alive. {\kf60}So,\N{\kf56}in {\kf68}1994,
+Dialogue: 0,0:00:27.56,0:00:28.58,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf22}with {\kf18}help {\kf24}from\N{\kf12}an {\kf26}engineer
+Dialogue: 0,0:00:28.58,0:00:30.56,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf44}friend, {\kf10}they {\kf24}built\N{\kf20}their {\kf27}four-storey
+Dialogue: 0,0:00:30.56,0:00:32.28,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf44}house {\kf34}around {\kf22}the\N{\kf36}existing {\kf36}tree.
+Dialogue: 0,0:00:33.48,0:00:35.28,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf22}The {\kf40}enormous {\kf42}trunk\N{\kf50}rises {\kf26}through
+Dialogue: 0,0:00:35.28,0:00:36.96,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf14}the {\kf38}house, {\kf30}while\N{\kf18}its {\kf40}branches
+Dialogue: 0,0:00:36.96,0:00:38.72,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf34}spread {\kf56}outside {\kf24}through\N{\kf38}openings {\kf24}in
+Dialogue: 0,0:00:38.72,0:00:41.50,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf8}the {\kf30}building. {\kf28}The\N{\kf40}unusual {\kf56}design
+Dialogue: 0,0:00:41.50,0:00:43.84,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf34}attracted {\kf56}attention, {\kf42}including\N{\kf32}visits {\kf26}from
+Dialogue: 0,0:00:43.84,0:00:45.82,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf42}engineering {\kf52}students {\kf50}interested\N{\kf32}in {\kf22}seeing
+Dialogue: 0,0:00:45.82,0:00:47.98,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf20}the {\kf32}house. {\kf28}They\N{\kf14}could {\kf12}have
+Dialogue: 0,0:00:47.98,0:00:49.26,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf28}removed {\kf26}the {\kf30}tree\N{\kf22}to {\kf22}make
+Dialogue: 0,0:00:49.26,0:00:51.00,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf22}room {\kf20}for {\kf14}a\N{\kf26}house. {\kf36}Instead,
+Dialogue: 0,0:00:51.32,0:00:52.54,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf16}they {\kf24}made {\kf26}room\N{\kf20}for {\kf36}both.
+Dialogue: 0,0:00:53.82,0:00:54.48,Default,,0,0,0,,{\fscx92\fscy92\t(0,120,\fscx100\fscy100)}{\kf18}Would {\kf12}you {\kf18}live\N{\kf18}here?
